@@ -1,0 +1,144 @@
+/* Global styles */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #bfebf2;
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* Container */
+.signup-container {
+  max-width: 480px;
+  margin: 50px auto;
+  padding: 30px 25px;
+  background: linear-gradient(#fbe3e8, #ebf6f5, #fbe3e8);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.signup-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c2c2c;
+}
+
+/* Form styles */
+.signupForm label {
+  display: block;
+  margin: 12px 0 5px;
+  color: #333;
+  font-weight: 500;
+}
+
+.signupForm input[type="text"],
+.signupForm input[type="email"],
+.signupForm input[type="password"],
+.signupForm input[type="tel"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
+
+.signupForm input:focus {
+  outline: none;
+  border-color: #2575fc;
+}
+
+/* Button styles */
+.signupForm button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.signupForm button[type="submit"] {
+  background-color: #2575fc;
+  color: white;
+}
+
+.signupForm button[type="submit"]:hover {
+  background-color: #6a11cb;
+}
+
+.goback-button {
+  background-color: #7c87ba;
+  color: white;
+  margin-top: 10px;
+}
+
+.goback-button:hover {
+  background-color: #5648a2;
+}
+
+/* Message */
+#message {
+  margin-top: 10px;
+  text-align: center;
+  font-weight: bold;
+  color: red;
+}
+
+/* Text link */
+.text {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.text h5 {
+  font-size: 0.95rem;
+}
+
+.text a {
+  color: #2575fc;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.text a:hover {
+  text-decoration: underline;
+}
+
+/* Checkbox groups */
+.checkbox-group {
+  margin-top: 20px;
+}
+
+.checkbox-group label {
+  font-weight: 500;
+}
+
+.checkbox-group input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+/* Sub-options */
+.sub-options {
+  margin: 10px 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .signup-container {
+    margin: 20px;
+    padding: 20px;
+  }
+
+  .sub-options {
+    margin-left: 10px;
+  }
+}
